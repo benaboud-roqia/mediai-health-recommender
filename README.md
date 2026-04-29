@@ -207,6 +207,11 @@ L'application est entièrement responsive :
 - Les appels API sont directs depuis le navigateur vers l'API LLM
 
 ---
+<img width="3455" height="1805" alt="image" src="https://github.com/user-attachments/assets/2127725e-2014-41b2-826c-08ea92106e01" />
+<img width="3455" height="1910" alt="image" src="https://github.com/user-attachments/assets/307d15a8-3459-4a4b-a690-b26c4f7596aa" />
+<img width="3455" height="1805" alt="image" src="https://github.com/user-attachments/assets/9cf1337b-4972-4584-8182-f316d69aa938" />
+
+
 
 ## 📄 Licence
 
